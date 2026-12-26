@@ -671,13 +671,6 @@
   <priority>0.8</priority>
 </url>
 <url>
-  <loc>https://iraqieco.github.io/database/organism.html?id=1001</loc>
-  
-  <lastmod>2026-12-26</lastmod>
-  <changefreq>weekly</changefreq>
-  <priority>0.8</priority>
-</url>
-<url>
   <loc>https://iraqieco.github.io/database/organism.html?id=1002</loc>
   
   <lastmod>2026-12-26</lastmod>
@@ -3696,20 +3689,6 @@
   <priority>0.8</priority>
 </url>
 <url>
-  <loc>https://iraqieco.github.io/database/organism.html?id=1416</loc>
-  
-  <lastmod>2026-12-26</lastmod>
-  <changefreq>weekly</changefreq>
-  <priority>0.8</priority>
-</url>
-<url>
-  <loc>https://iraqieco.github.io/database/organism.html?id=1418</loc>
-  
-  <lastmod>2026-12-26</lastmod>
-  <changefreq>weekly</changefreq>
-  <priority>0.8</priority>
-</url>
-<url>
   <loc>https://iraqieco.github.io/database/organism.html?id=1420</loc>
   
   <lastmod>2026-12-26</lastmod>
@@ -4830,13 +4809,6 @@
     <image:loc>https://i.ibb.co/rfQtd0yN/Screenshot.jpg</image:loc>
   </image:image>
   <lastmod>2026-07-24</lastmod>
-  <changefreq>weekly</changefreq>
-  <priority>0.8</priority>
-</url>
-<url>
-  <loc>https://iraqieco.github.io/database/organism.html?id=1591</loc>
-  
-  <lastmod>2026-07-25</lastmod>
   <changefreq>weekly</changefreq>
   <priority>0.8</priority>
 </url>
@@ -7182,6 +7154,34 @@
 </url>
 <url>
   <loc>https://iraqieco.github.io/database/organism.html?id=1926</loc>
+  
+  <lastmod>2026-12-26</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.8</priority>
+</url>
+<url>
+  <loc>https://iraqieco.github.io/database/organism.html?id=1927</loc>
+  
+  <lastmod>2026-12-26</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.8</priority>
+</url>
+<url>
+  <loc>https://iraqieco.github.io/database/organism.html?id=1928</loc>
+  
+  <lastmod>2026-12-26</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.8</priority>
+</url>
+<url>
+  <loc>https://iraqieco.github.io/database/organism.html?id=1929</loc>
+  
+  <lastmod>2026-12-26</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.8</priority>
+</url>
+<url>
+  <loc>https://iraqieco.github.io/database/organism.html?id=1930</loc>
   
   <lastmod>2026-12-26</lastmod>
   <changefreq>weekly</changefreq>
