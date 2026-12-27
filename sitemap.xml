@@ -701,6 +701,9 @@
 <url>
   <loc>https://iraqieco.github.io/database/organism.html?id=1006</loc>
   
+  <image:image xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+    <image:loc>https://inaturalist-open-data.s3.amazonaws.com/photos/776523349/large.jpg</image:loc>
+  </image:image>
   <lastmod>2026-12-27</lastmod>
   <changefreq>weekly</changefreq>
   <priority>0.8</priority>
@@ -736,6 +739,9 @@
 <url>
   <loc>https://iraqieco.github.io/database/organism.html?id=1011</loc>
   
+  <image:image xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+    <image:loc>https://inaturalist-open-data.s3.amazonaws.com/photos/778330233/large.jpg</image:loc>
+  </image:image>
   <lastmod>2026-12-27</lastmod>
   <changefreq>weekly</changefreq>
   <priority>0.8</priority>
